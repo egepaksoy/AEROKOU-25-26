@@ -1,0 +1,30 @@
+{
+    "CONN-PORT": "udp:172.22.160.1:14550",
+    "DRONE":
+    {
+        "id": 1,
+        "alt": 5,
+        "name": "Feniks-Kisa",
+        "geri_don": true,
+
+        "rotation_mission": {
+            "enabled": true,
+            "target_location": [40.7121269, 30.0245897],
+            "rotation": {
+                "enabled": true,
+                "speed": 15,
+                "direction": 1
+            }
+        },
+
+        "square_mission": {
+            "enabled": true,
+            "points": [
+                [-35.36313697, 149.16515730],
+                [-35.36312697, 149.16515730],
+                [-35.36311697, 149.16515730],
+                [-35.36310697, 149.16515730]
+            ]
+        }
+    }
+}

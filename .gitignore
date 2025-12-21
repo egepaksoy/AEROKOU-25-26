@@ -1,0 +1,59 @@
+# --------------------
+# Python
+# --------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --------------------
+# Virtual Environment
+# --------------------
+venv/
+.env/
+.env*/
+.venv/
+
+# --------------------
+# Distribution / Packaging
+# --------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# --------------------
+# Logs & Runtime files
+# --------------------
+*.log
+*.sqlite3
+
+# --------------------
+# IDE / Editor
+# --------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --------------------
+# OS
+# --------------------
+.DS_Store
+Thumbs.db
+
+# --------------------
+# Jupyter
+# --------------------
+.ipynb_checkpoints/
+
+# --------------------
+# Coverage / Testing
+# --------------------
+.coverage
+htmlcov/
+.pytest_cache/
+
+# --------------------
+# Environment variables
+# --------------------
+.env.local

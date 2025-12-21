@@ -1,0 +1,19 @@
+{
+    "CONN-PORT": "com16",
+    "DRONE":
+    {
+        "id": 0,
+        "alt": 5,
+        "loc": [40.7121045, 30.0245699],
+        "name": "Feniks-kisa",
+        "fov": 65,
+        "orta-oran": 0.4,
+        "gimbal": {"channel": 5, "pwms": [1000, 1500, 2000]},
+        "target-cls": "fire-poster",
+        "area-meter": 5,
+        "distance-meter": 1,
+        "geri-don": true,
+        "acil-mode": "LAND"
+    }
+}
+
